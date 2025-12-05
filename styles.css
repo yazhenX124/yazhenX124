@@ -1,0 +1,86 @@
+body {
+    background-image: url("cookiebg.jpg");
+}
+
+.centering {
+    width: 500px;
+    height: 200px;      
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.topred {
+    font-family: Arial;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: rgb(226, 102, 102);
+    width: 600px;
+    height: 40px;     
+    text-align: center;
+}
+
+.midpink {
+    background-color: pink;
+    width: 600px;
+    height: 300px;   
+    box-sizing: border-box;
+}
+
+.image-container {
+  display: flex;
+  justify-content: center; 
+  gap: 15px;
+  margin-bottom: 20px; 
+}
+
+.image-container img {
+  width: 150px; 
+  height: auto;
+}
+
+.gift-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto 40px;
+    border: 3px solid 
+    overflow: hidden; 
+    text-align: center;
+}
+
+.Gift_Options {
+    background-color:rgb(226, 102, 102);
+    color: white;
+    border: 3px solid #5b001b;
+    font-size: 18px;
+    padding: 5px 0;
+    font-weight: bold;
+}
+
+.Chocolates {
+    background-color:rgb(226, 102, 102);
+    color: white;
+    border: 3px solid #5b001b;
+    font-size: 18px;
+    padding: 2px 0;
+}
+
+.Cookies {
+    background-color:rgb(226, 102, 102);
+    color: white;
+    border: 3px solid #5b001b;
+    font-size: 18px;
+    padding: 2px;
+}
+
+.price-cell {
+  background-color: pink;
+  color: black;
+  width: 150px;
+  text-align: center;
+  border: 3px solid #5b001b;
+  padding: 2px;
+}
+
+
+
